@@ -24,12 +24,15 @@ papers you most want to see. Plain language is fine. For example:
 
 Delete the line below and write yours in its place.
 -->
-Replace this paragraph with 3 to 5 sentences describing your research.
-
+I am interested in clinical interventions for high risk populations particularly youth and marginalized population in topics related to mental health such as suicide. I also am interested in understanding what specific factors contribute to increased suicide risk within high risk population. I am also interested in understanding the course of mood disorders and understanding high risk populations with mood disorder and how to help the health and wellbeing of patients with mood disorders.
 ## Journals
 
 <!--
 Your highest-priority journals, one per line. Full names are fine. Spelling matters:
 each one is looked up in PubMed. Delete the example line below.
 -->
-- Replace with a journal name
+- Journal of Affective Disorders
+- Suicide and Life-Threatening Behavior
+- The Journal of Crisis Intervention and Suicide Prevention
+- Journal of Mood & Anxiety Disorders
+- Frontiers in Psychiatry – Mood Disorders
